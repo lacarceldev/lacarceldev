@@ -24,8 +24,8 @@ I am fully open to joining a game studio where I can share, combine, and elevate
 
 | Name | Description | Engine | Native Version | Language | Documentation |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Data Driven Event Controller (DDEC)** | *Phase-driven actor event management and execution via decoupled C++ subsystems and components.* | *Unreal Engine* | *5.8* | *Blueprint* | [Repository](https://github.com/lacarceldev/data-driven-event-controller-DDEC) |
-| **Runtime Data Layer Manager** | *Dynamic runtime loading/unloading and Data Layer state persistence.* | *Unreal Engine* | *5.8* | *C++ / Blueprint* | [Repository](https://github.com/lacarceldev/data-layer-manager) |
+| **Data Driven Event Controller (DDEC)** | *Phase-driven actor event management and execution via decoupled C++ subsystems and components.* | *Unreal Engine* | *5.8* | *C++ / Blueprint* | [Repository](https://github.com/lacarceldev/data-driven-event-controller-DDEC) |
+| **Runtime Data Layer Manager** | *Dynamic runtime loading/unloading and Data Layer state persistence.* | *Unreal Engine* | *5.8* | *Blueprint* | [Repository](https://github.com/lacarceldev/data-layer-manager) |
 
 ## 🗂️ Level Design
 [Repository](https://github.com/lacarceldev/level-design)
