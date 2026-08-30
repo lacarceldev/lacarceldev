@@ -15,7 +15,7 @@ I am fully open to joining a game studio where I can share, combine, and elevate
 
 | Project Name | Genre | Engine | Studio | Year / Status | Documentation |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| *[Next Project]* | *[TBD]* | *[TBD]* | Bastille Alan Studios | *Coming soon* | *Coming soon* |
+| *[Next Project]* | *[TBD]* | *[TBD]* | Bastille Alan Studios | *In progress* | *Coming soon* |
 | **Echoes** | Psychological Survival Horror | UE5 | Red Torii Studio | 2026 / Demo | [Repository](https://github.com/lacarceldev/echoes) |
 | **Masacre del Norte** | Narrative / Tactical 3rd-Person Stealth | UE5 | TFM Project | 2025 / Concept | [Repository](https://github.com/lacarceldev/masacre-del-norte) |
 | *[Next Project]* | *[TBD]* | *[TBD]* | *In Concept* | *Coming soon* | *Coming soon* |
@@ -26,6 +26,7 @@ I am fully open to joining a game studio where I can share, combine, and elevate
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Data Driven Event Controller (DDEC)** | *Phase-driven actor event management and execution via decoupled C++ subsystems and components.* | *Unreal Engine* | *5.8* | *C++ / Blueprint* | [Repository](https://github.com/lacarceldev/data-driven-event-controller-DDEC) |
 | **Runtime Data Layer Manager** | *Dynamic runtime loading/unloading and Data Layer state persistence.* | *Unreal Engine* | *5.8* | *Blueprint* | [Repository](https://github.com/lacarceldev/data-layer-manager) |
+| **Nexus Dialogue System** | *Dynamic dialogue generation via Data Tables with choice selection and voice-acting support.* | *Unreal Engine* | *5.5* | *Blueprint* | [Repository](https://github.com/lacarceldev/nexus-dialogue-system) |
 
 ## 🗂️ Level Design
 [Repository](https://github.com/lacarceldev/level-design)
