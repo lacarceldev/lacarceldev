@@ -1,7 +1,9 @@
 # Pedro Lacárcel
 ### Level Designer & Gameplay Programmer · Unreal Engine 5
 
-Founder and solo developer at **Red Torii Studio**, specializing in **level design, gameplay programming, and level scripting**. Experienced across the full production pipeline, owning architecture, mechanics, narrative integration, and optimization through to commercial PC releases. I regularly collaborate with artists, illustrators, and voice actors to bring my commercial PC titles to life.
+Founder and solo developer at **Red Torii Studio**, specializing in **level design, gameplay programming, and level scripting**.
+
+Experienced across the full production pipeline, owning architecture, mechanics, narrative integration, and optimization through to commercial PC releases. I regularly collaborate with artists, illustrators, and voice actors to bring my commercial PC titles to life.
 
 Open to studio opportunities and collaborative game development roles.
 
