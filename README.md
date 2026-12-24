@@ -13,10 +13,10 @@ Open to studio opportunities and collaborative game development roles.
 
 ## 🗂️ Project Catalog
 
-| Project Name | Genre | Studio | Role | Year / Status | Documentation |
+| Project Name | Genre | Studio | Role | Release | Documentation |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | *[Next Project]* | *[TBD]* | Bastille Alan Studios | Level Designer & Programmer | *In progress* | *Coming soon* |
-| <img src="./Media/Echoes.png" width="100"> | First-Person Psychological Horror / Narrative-Driven | <img src="./Media/RedToriiStudio.png" width="80"> | Solo dev (Generalist) | 2026 | [Repository](https://github.com/lacarceldev/echoes) |
+| <img src="./Media/Echoes.png" width="100"> | First-Person Psychological Horror / Narrative-Driven | <img src="./Media/RedToriiStudio.png" width="80"> | Solo dev (Generalist) | December 2026 | [Repository](https://github.com/lacarceldev/echoes) |
 
 ## 🗂️ Plugin Catalog
 
