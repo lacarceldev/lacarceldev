@@ -16,7 +16,7 @@ I am fully open to joining a game studio where I can share, combine, and elevate
 | Project Name | Genre | Engine | Studio | Role | Year / Status | Documentation |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | *[Next Project]* | *[TBD]* | *[TBD]* | Bastille Alan Studios | Level Designer & Programmer | *In progress* | *Coming soon* |
-| **Echoes** | Psychological Survival Horror | UE5 | Red Torii Studio | Solo dev (Generalist) | 2026 / Demo | [Repository](https://github.com/lacarceldev/echoes) |
+| **Echoes** | Psychological Survival Horror | UE5 | Red Torii Studio | Solo dev (Generalist) | 2026 / Game | [Repository](https://github.com/lacarceldev/echoes) |
 | **Masacre del Norte** | Narrative / Tactical 3rd-Person Stealth | UE5 | Master's thesis | Solo dev (Generalist) | 2025 / Concept | [Repository](https://github.com/lacarceldev/masacre-del-norte) |
 | *[Next Project]* | *[TBD]* | *[TBD]* | *In Concept* | *Coming soon* | *Coming soon* | *Coming soon* |
 
