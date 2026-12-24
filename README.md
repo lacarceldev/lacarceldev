@@ -14,7 +14,7 @@ Open to studio opportunities and collaborative game development roles.
 ## 🗂️ Project Catalog
 
 | Project Name | Genre | Studio | Role | Year / Status | Documentation |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 | *[Next Project]* | *[TBD]* | Bastille Alan Studios | Level Designer & Programmer | *In progress* | *Coming soon* |
 | **Echoes** | First-Person Psychological Horror / Narrative-Driven | Red Torii Studio | Solo dev (Generalist) | 2026 | [Repository](https://github.com/lacarceldev/echoes) |
 
